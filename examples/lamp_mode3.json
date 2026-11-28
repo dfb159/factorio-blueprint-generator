@@ -1,0 +1,63 @@
+{
+    "blueprint": {
+        "entities": [
+            {
+                "always_on": true,
+                "color": {
+                    "a": 1,
+                    "b": 0.85098040103912353515625,
+                    "g": 0.3411764800548553466796875,
+                    "r": 0.6705882549285888671875
+                },
+                "control_behavior": {
+                    "circuit_enabled": true,
+                    "color_mode": 1,
+                    "use_colors": true
+                },
+                "entity_number": 1,
+                "name": "small-lamp",
+                "position": {
+                    "x": -79.5,
+                    "y": -208.5
+                }
+            },
+            {
+                "always_on": true,
+                "color": {
+                    "a": 1,
+                    "b": 0.85098040103912353515625,
+                    "g": 0.3411764800548553466796875,
+                    "r": 0.6705882549285888671875
+                },
+                "control_behavior": {
+                    "circuit_enabled": true,
+                    "use_colors": true
+                },
+                "entity_number": 2,
+                "name": "small-lamp",
+                "position": {
+                    "x": -79.5,
+                    "y": -206.5
+                }
+            }
+        ],
+        "icons": [
+            {
+                "index": 1,
+                "signal": {
+                    "name": "small-lamp"
+                }
+            }
+        ],
+        "item": "blueprint",
+        "version": 562954250027018,
+        "wires": [
+            [
+                1,
+                1,
+                2,
+                1
+            ]
+        ]
+    }
+}
